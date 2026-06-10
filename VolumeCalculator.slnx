@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VolumeCalculator/VolumeCalculator.csproj" />
+  <Project Path="VolumeCalsulator.Tests/VolumeCalsulator.Tests.csproj" Id="de9f1479-5ea2-4dab-a9c2-89fefb4750a7" />
+</Solution>
